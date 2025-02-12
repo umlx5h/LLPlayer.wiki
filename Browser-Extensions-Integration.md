@@ -23,6 +23,8 @@ This is required for offline execution.
 Install any browser extension to look up words.  
 For learning Japanese, there are [Yomitan](https://github.com/yomidevs/yomitan) and [10ten](https://github.com/birchill/10ten-ja-reader).
 
+Whole text is sent to the browser so any extensions can be used.
+
 ### 3. (LLPlayer) Enables the auto subtitle copy feature
 
 Please open settings in LLPlayer and open section `Subtitles > Word Action`.
