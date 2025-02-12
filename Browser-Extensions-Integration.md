@@ -1,4 +1,4 @@
-# Browser Extensions (Yomitan, 10ten, etc...)
+# Browser Extensions Integration (Yomitan, 10ten, etc...)
 
 LLPlayer can work with language-specific browser extensions such as [Yomitan](https://github.com/yomidevs/yomitan) and [10ten](https://github.com/birchill/10ten-ja-reader) via the clipboard.
 
