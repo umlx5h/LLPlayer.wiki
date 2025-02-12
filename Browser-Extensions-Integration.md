@@ -44,7 +44,7 @@ Please open settings and open section `Keys`.
 ### 5. (browser) Open "Texthooker" page
 
 You need a web page to insert subtitles obtained via the clipboard.  
-I recommend a specialized page such as "Texthooker" below, which has convenient features such as auto-scrolling.
+I recommend a specialized page such as `Texthooker` below, which has convenient features such as auto-scrolling.
 
 https://anacreondjt.gitlab.io/docs/texthooker/
 
