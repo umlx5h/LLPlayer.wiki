@@ -4,6 +4,8 @@ LLPlayer can work with language-specific browser extensions such as [Yomitan](ht
 
 I plan to incorporate these into the player in the future, but here is a way to send subtitles text to the browser via the clipboard.
 
+It cannot be used inside the video, but can be used in an external browser.
+
 ## Steps
 
 ### 1. (browser) Install "Clipboard Inserter" extesion
@@ -59,5 +61,7 @@ After opening the [Texthooker page](https://anacreondjt.gitlab.io/texthooker.htm
 Each time the subtitle changes, the text subtitle is copied to the browser.
 
 Thus, you can use a browser extension such as `Yomitan` or `10ten` to look up the meaning of words.
+
+Note that this will not work for bitmap subtitles. You must prepare text subtitles or convert bitmap to text with OCR.
 
 If you no longer need it, press `Alt+A` or other to turn off the auto-copy function.
