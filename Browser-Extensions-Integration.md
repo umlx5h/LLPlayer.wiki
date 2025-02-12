@@ -6,19 +6,40 @@ I plan to incorporate these into the player in the future, but here is a way to 
 
 ## Steps
 
-### 1. Install "Clipboard Inserter" extesion in your browser
+### 1. (browser) Install "Clipboard Inserter" extesion
 
 An extension is needed to send subtitles text to the browser via the clipboard.
 
 [Chromium](https://chromewebstore.google.com/detail/clipboard-inserter/deahejllghicakhplliloeheabddjajm)  
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/lap-clipboard-inserter/)
 
-### 2. Install browser extensions such as Yomitan and 10ten
+For Chromium, Please set `Allow access to file URLs` to enabled in the `Clipboard Inserter` extension settings.  
+This is required for offline execution.
+
+### 2. (browser) Install browser extensions such as Yomitan and 10ten
 
 Install any browser extension to look up words.  
 For learning Japanese, there are [Yomitan](https://github.com/yomidevs/yomitan) and [10ten](https://github.com/birchill/10ten-ja-reader).
 
-### 3. Open "Texthooker" page in your browser
+### 3. (LLPlayer) Enables the auto subtitle copy feature
+
+Please open settings in LLPlayer and open section `Subtitles > Word Action`.
+
+In `Subtitles Special Actions`, Please enable `Auto Text Copy` toggle.  
+In `Auto Text Copy Target`, You can select the subtitles to be copied. The default is to copy the primary subtitle.
+
+### 4. (LLPlayer) Set up a shortcut to toggle auto-copy
+
+It is recommended that you toggle the auto-copy feature as needed, as subtitles are copied to the clipboard each time they change.  
+The default key is set to `Alt+A`.
+
+If you want to change this, or if it is not set, let's set it.
+
+Please open settings and open section `Keys`.
+
+`Action: ToggleSubsAutoTextCopy` is the toggle action, Please set this to any shortcut you like.
+
+### 5. (browser) Open "Texthooker" page
 
 You need a web page to insert subtitles obtained via the clipboard.  
 I recommend a specialized page such as "Texthooker" below, which has convenient features such as auto-scrolling.
@@ -29,9 +50,14 @@ It is also possible to run offline by downloading the following pages as html.
 
 https://anacreondjt.gitlab.io/texthooker.html
 
-### 4. Enables the auto subtitle copy feature in LLPlayer
+### 6. (browser) Enable the Clipboard Inserter on the Texthooker page
 
-Please open settings in LLPlayer and open section `Subtitles > Word Action`.
+After opening the [Texthooker page](https://anacreondjt.gitlab.io/texthooker.html), activate the `Clipboard Inserter` by clicking on the extension icon in the upper right corner of your browser.
 
-In `Subtitles Special Actions`, Please enable `Auto Text Copy` toggle.
-In `Auto Text Copy Target`, You can select the subtitles to be copied. The default is to copy the primary subtitle.
+### 7. (LLPlayer) Play video with subtitles
+
+Each time the subtitle changes, the text subtitle is copied to the browser.
+
+Thus, you can use a browser extension such as `Yomitan` or `10ten` to look up the meaning of words.
+
+If you no longer need it, press `Alt+A` or other to turn off the auto-copy function.
