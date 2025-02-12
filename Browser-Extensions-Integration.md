@@ -29,7 +29,7 @@ Whole text is sent to the browser so any extensions can be used.
 
 Please open settings in LLPlayer and open section `Subtitles > Word Action`.
 
-In `Subtitles Special Actions`, Please enable `Auto Text Copy` toggle.  
+In `Subtitles Auto Copy`, Please enable `Auto Text Copy` toggle.  
 In `Auto Text Copy Target`, You can select the subtitles to be copied. The default is to copy the primary subtitle.
 
 ### 4. (LLPlayer) Set up a shortcut to toggle auto-copy
