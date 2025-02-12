@@ -8,7 +8,7 @@ It cannot be used inside the video, but can be used in an external browser.
 
 ## Steps
 
-### 1. (browser) Install "Clipboard Inserter" extesion
+### 1. (Browser) Install "Clipboard Inserter" extesion
 
 An extension is needed to send subtitles text to the browser via the clipboard.
 
@@ -18,7 +18,7 @@ An extension is needed to send subtitles text to the browser via the clipboard.
 For Chromium, Please set `Allow access to file URLs` to enabled in the `Clipboard Inserter` extension settings.  
 This is required for offline execution.
 
-### 2. (browser) Install browser extensions such as Yomitan and 10ten
+### 2. (Browser) Install browser extensions such as Yomitan and 10ten
 
 Install any browser extension to look up words.  
 For learning Japanese, there are [Yomitan](https://github.com/yomidevs/yomitan) and [10ten](https://github.com/birchill/10ten-ja-reader).
@@ -43,7 +43,7 @@ Please open settings and open section `Keys`.
 
 `Action: ToggleSubsAutoTextCopy` is the toggle action, Please set this to any shortcut you like.
 
-### 5. (browser) Open "Texthooker" page
+### 5. (Browser) Open "Texthooker" page
 
 You need a web page to insert subtitles obtained via the clipboard.  
 I recommend a specialized page such as `Texthooker` below, which has convenient features such as auto-scrolling.
@@ -54,7 +54,7 @@ It is also possible to run offline by downloading the following pages as html.
 
 https://anacreondjt.gitlab.io/texthooker.html
 
-### 6. (browser) Enable the Clipboard Inserter on the Texthooker page
+### 6. (Browser) Enable the Clipboard Inserter on the Texthooker page
 
 After opening the [Texthooker page](https://anacreondjt.gitlab.io/texthooker.html), activate the `Clipboard Inserter` by clicking on the extension icon in the upper right corner of your browser.
 
