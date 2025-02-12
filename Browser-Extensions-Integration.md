@@ -2,7 +2,7 @@
 
 LLPlayer can work with language-specific browser extensions such as [Yomitan](https://github.com/yomidevs/yomitan) and [10ten](https://github.com/birchill/10ten-ja-reader) via the clipboard.
 
-I plan to incorporate these into the player in the future, but here is a way to send subtitles text to the browser via the clipboard.
+I plan to incorporate these into the player in the future (issue: #13), but here is a way to send subtitles text to the browser via the clipboard.
 
 It cannot be used inside the video, but can be used in an external browser.
 
