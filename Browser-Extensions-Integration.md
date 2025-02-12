@@ -41,7 +41,7 @@ If you want to change this, or if it is not set, let's set it.
 
 Please open settings and open section `Keys`.
 
-`Action: ToggleSubsAutoTextCopy` is the toggle action, Please set this to any shortcut you like.
+`Action: ToggleSubsAutoTextCopy (subtitles)` is the toggle action, Please set this to any shortcut you like.
 
 ### 5. (Browser) Open "Texthooker" page
 
