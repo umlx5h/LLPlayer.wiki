@@ -44,6 +44,7 @@ The following tutorials are helpful in creating a video player with the ffmpeg A
 * [How to Write a Video Player in Less Than 1000 Lines (Original)](http://dranger.com/ffmpeg/ffmpeg.html)
 * [How to Write a Video Player in Less Than 1000 Lines (Revised)](https://github.com/rambod-rahmani/ffmpeg-video-player)
 
-For a more practical sample video player, the ffplay code is very helpful.
+For a more practical sample video player, the ffplay code is very helpful.  
+You will understand it after doing the tutorial above.
 
 https://github.com/FFmpeg/FFmpeg/blob/master/fftools/ffplay.c
