@@ -48,3 +48,7 @@ For a more practical sample video player, the ffplay code is very helpful.
 You will understand it after doing the tutorial above.
 
 https://github.com/FFmpeg/FFmpeg/blob/master/fftools/ffplay.c
+
+More details on the ffmpeg API can be found in the following document.
+
+https://ffmpeg.org/doxygen/7.0/index.html
