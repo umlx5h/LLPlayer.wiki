@@ -23,7 +23,7 @@ For learning Japanese, there are [Yomitan](https://github.com/yomidevs/yomitan) 
 
 Whole text is sent to the browser so any extensions can be used.
 
-### 3. (LLPlayer) Enables the auto subtitle copy feature
+### 3. (LLPlayer) Enable the auto subtitle copy feature
 
 Please open settings in LLPlayer and open section `Subtitles > Word Action`.
 
