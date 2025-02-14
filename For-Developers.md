@@ -32,6 +32,10 @@ recommended authors
 * https://app.pluralsight.com/profile/author/thomas-huber
 * https://app.pluralsight.com/profile/author/brian-lagunas
 
+The following book is also recommended because it has a very good collection of code samples.
+
+[Pro WPF 4.5 in C#: Windows Presentation Foundation in .NET 4.5](https://www.amazon.com/dp/1430243651)
+
 ### FFmpeg
 
 The following tutorials are helpful in creating a video player with the ffmpeg API.
