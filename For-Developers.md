@@ -1,4 +1,4 @@
-It is built in C# and WPF, so customization is relatively easy compared to C.  
+It is written in C# and WPF, so customization is relatively easy compared to C projects.  
 This page provides a collection of useful tips for development.
 
 ## Development Environment
