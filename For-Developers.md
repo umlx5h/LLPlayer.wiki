@@ -1,6 +1,12 @@
 It is built in C# and WPF, so customization is relatively easy compared to C.  
 This page provides a collection of useful tips for development.
 
+## Development Environment
+
+[Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/) is usually recommended.
+
+If you install VS with desktop development in C# enabled, you can open the sln file and build right away.
+
 ## Core of the video player
 
 The core of the video player is implemented using the [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) library.
@@ -16,6 +22,7 @@ https://github.com/SuRGeoNix/Flyleaf/tree/master/Samples/FlyleafPlayer%20(WPF%20
 ## References
 
 ### WPF
+
 [WPF](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/overview/?view=netdesktop-9.0) is used for the UI framework and [MVVM](https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm) for the code architecture.
 
 To learn WPF, I recommend Pluralsight courses.  
@@ -27,4 +34,12 @@ recommended authors
 
 ### FFmpeg
 
+The following tutorials are helpful in creating a video player with the ffmpeg API.
 
+* [ffmpeg libav tutorial](https://github.com/leandromoreira/ffmpeg-libav-tutorial)
+* [How to Write a Video Player in Less Than 1000 Lines (Original)](http://dranger.com/ffmpeg/ffmpeg.html)
+* [How to Write a Video Player in Less Than 1000 Lines (Revised)](https://github.com/rambod-rahmani/ffmpeg-video-player)
+
+For a more practical sample video player, the ffplay code is very helpful.
+
+https://github.com/FFmpeg/FFmpeg/blob/master/fftools/ffplay.c
