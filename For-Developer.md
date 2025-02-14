@@ -1,3 +1,30 @@
-# For Developer
+It is built in C# and WPF, so customization is relatively easy compared to C.  
+This page provides a collection of useful tips for development.
 
-## 
+## Core of the video player
+
+The core of the video player is implemented using the [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) library.
+
+The following wiki summarizes how to use this library.
+
+https://github.com/SuRGeoNix/Flyleaf/wiki
+
+The sample projects in Flyleaf's Samples/ are helpful for implementation.
+
+https://github.com/SuRGeoNix/Flyleaf/tree/master/Samples/FlyleafPlayer%20(WPF%20Control)%20(WPF)
+
+## References
+
+### WPF
+[WPF](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/overview/?view=netdesktop-9.0) is used for the UI framework and [MVVM](https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm) for the code architecture.
+
+To learn WPF, I recommend Pluralsight courses.  
+In my case, with no experience, I was able to handle it to some extent after taking the course.
+
+recommended authors
+* https://app.pluralsight.com/profile/author/thomas-huber
+* https://app.pluralsight.com/profile/author/brian-lagunas
+
+### FFmpeg
+
+
