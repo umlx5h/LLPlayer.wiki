@@ -30,6 +30,8 @@ Please open settings in LLPlayer and open section `Subtitles > Word Action`.
 In `Subtitles Auto Copy`, Please enable `Auto Text Copy` toggle.  
 In `Auto Text Copy Target`, You can select the subtitles to be copied. The default is to copy the primary subtitle.
 
+`Subtitles Auto Copy` can be toggled with the shortcut keys described below, so it is recommended that the default setting be disabled and saved.
+
 ### 4. (LLPlayer) Set up a shortcut to toggle auto-copy
 
 It is recommended that you toggle the auto-copy feature as needed, as subtitles are copied to the clipboard each time they change.  
