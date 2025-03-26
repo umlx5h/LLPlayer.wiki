@@ -16,7 +16,7 @@ However, there are currently the following problems.
 
 Currently, **This engine is not recommended**.
 
-## Faster-Whisper (XXL)
+## Faster-Whisper (XXL) (recommended)
 official: https://github.com/SYSTRAN/faster-whisper  
 using CLI: https://github.com/Purfview/whisper-standalone-win
 
