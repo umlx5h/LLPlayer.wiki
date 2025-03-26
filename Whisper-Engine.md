@@ -1,0 +1,35 @@
+LLPlayer currently supports two Whisper engines. Each engine is explained below.
+
+## whisper.cpp
+
+official: https://github.com/ggerganov/whisper.cpp  
+using library: https://github.com/sandrohanea/whisper.net
+
+whisper.cpp is an whisper engine that can be used immediately after downloading LLPlayer.
+
+Using CUDA or Vulkan or OpenVINO, you can generate subtitles very fast.
+However, there are currently the following problems.
+
+- inaccurate subtitle timestamps
+- serious bug that generates the same subtitle over and over again (hallucination, repeat bug)
+  - issue #2
+
+Currently, **This engine is not recommended**.
+
+## Faster-Whisper (XXL)
+official: https://github.com/SYSTRAN/faster-whisper  
+using CLI: https://github.com/Purfview/whisper-standalone-win
+
+Faster-Whisper requires a separate engine download in LLPlayer.
+Please download it from the ASR settings.
+
+Faster-Whisper runs fast on CPUs and can generate even faster if CUDA is available.
+
+The subtitle timestamps are very accurate and the operation is very stable with no hallucination bugs.
+
+**This engine is recommended**.
+
+
+
+
+
