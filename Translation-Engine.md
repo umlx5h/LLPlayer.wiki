@@ -2,11 +2,11 @@
 
 LLPlayer supports multiple translation engines. Each engine is explained below.
 
-# Normal Translation Engine
+## Normal Translation Engine
 
 It is a normal translation API, sending subtitles one by one, so accuracy is low, but it works fast and very stable.
 
-## GoogleV1
+### GoogleV1
 
 | Accuracy (A-E) | Speed (A-E) | Price | Local / Remote |
 | -------------- | ----------- | ----- | -------------- |
@@ -16,7 +16,7 @@ Google Translation V1: https://translate.googleapis.com
 
 Translation accuracy is not good, but it is free and very fast.
 
-## DeepL
+### DeepL
 
 | Accuracy | Speed | Price        | Local / Remote |
 | -------- | ----- | ------------ | -------------- |
@@ -26,7 +26,7 @@ DeepL: https://www.deepl.com
 
 API key is required with registered account. A certain amount of usage per month is free of charge.
 
-## DeepLX
+### DeepLX
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
@@ -35,13 +35,13 @@ API key is required with registered account. A certain amount of usage per month
 DeepLX: https://github.com/OwO-Network/DeepLX
 
 
-# LLM Translation Engine
+## LLM Translation Engine
 
 This is a chat-style API.  
 It can retain the context of the subtitles, so the translation is accurate than normal APIs.  
 However, it is not stable.
 
-## Ollama
+### Ollama
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
@@ -54,14 +54,14 @@ Since the AI is run locally, a significant CPU and GPU are required to use it co
 
 The server must be up and running and the model must be downloaded in the command line.
 
-### Recommended Models
+#### Recommended Models
 
 * [aya-expanse](https://ollama.com/library/aya-expanse)
 * [aya](https://ollama.com/library/aya)
 * [gemma3](https://ollama.com/library/gemma3)
 
 
-## LMStudio
+### LMStudio
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
@@ -74,7 +74,7 @@ Since the AI is run locally, a considerable CPU and GPU are required to use it c
 
 The server must be up and running and the model must be downloaded in the GUI.
 
-## OpenAI
+### OpenAI
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
@@ -85,7 +85,7 @@ OpenAI API: https://openai.com/index/openai-api
 API key is required with registered account.  
 It can translate with very high accuracy.
 
-## Claude
+### Claude
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
