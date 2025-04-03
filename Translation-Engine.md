@@ -45,7 +45,7 @@ However, it is not stable.
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
-| B - D    | C - E | Free  | Local          |
+| A - D    | B - E | Free  | Local          |
 
 Ollama: https://ollama.com
 
@@ -65,7 +65,7 @@ The server must be up and running and the model must be downloaded in the comman
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
-| B - D    | C - E | Free  | Local          |
+| A - D    | B - E | Free  | Local          |
 
 LM Studio: https://lmstudio.ai
 
