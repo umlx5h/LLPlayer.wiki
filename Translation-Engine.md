@@ -38,7 +38,7 @@ DeepLX: https://github.com/OwO-Network/DeepLX
 ## LLM Translation Engine
 
 This is a chat-style API.  
-It can retain the context of the subtitles, so the translation is accurate than normal APIs.  
+It can retain the context of the subtitles, so the translation is more accurate than normal APIs.  
 However, it is not stable.
 
 ### Ollama
