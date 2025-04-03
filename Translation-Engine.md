@@ -20,7 +20,7 @@ Translation accuracy is not good, but it is free and very fast.
 
 | Accuracy | Speed | Price        | Local / Remote |
 | -------- | ----- | ------------ | -------------- |
-| C        | C     | Free or Paid | Remote         |
+| C        | B     | Free or Paid | Remote         |
 
 DeepL: https://www.deepl.com
 
@@ -30,7 +30,7 @@ API key is required with registered account. A certain amount of usage per month
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
-| C        | D     | Free  | Remote         |
+| C        | C     | Free  | Remote         |
 
 DeepLX: https://github.com/OwO-Network/DeepLX
 
