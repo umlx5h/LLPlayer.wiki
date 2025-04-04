@@ -1,5 +1,3 @@
- (work in progress)
-
 LLPlayer supports multiple translation engines. Each engine is explained below.
 
 ## Normal Translation Engine
