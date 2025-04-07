@@ -81,6 +81,8 @@ The server must be up and running and the model must be downloaded in the GUI.
 OpenAI API: https://openai.com/index/openai-api
 
 API key is required with registered account.  
+Billing is required to use the service.  
+
 It can translate with very high accuracy.
 
 ### Claude
@@ -92,4 +94,6 @@ It can translate with very high accuracy.
 Anthropic Claude API: https://www.anthropic.com/api
 
 API key is required with registered account.  
+Billing is required to use the service.
+
 It can translate with very high accuracy.
