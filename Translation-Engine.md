@@ -48,7 +48,8 @@ However, it is not stable.
 Ollama: https://ollama.com
 
 It is an LLM engine that runs locally.  
-Since the AI is run locally, a significant CPU and GPU are required to use it comfortably.
+Since the AI is run locally, a significant CPU and GPU are required to use it comfortably.  
+The amount of memory is important for a GPU.
 
 The server must be up and running and the model must be downloaded in the command line.
 
@@ -57,6 +58,29 @@ The server must be up and running and the model must be downloaded in the comman
 * [aya-expanse](https://ollama.com/library/aya-expanse)
 * [aya](https://ollama.com/library/aya)
 * [gemma3](https://ollama.com/library/gemma3)
+
+#### Setup Overview
+
+1. Install Ollama
+2. Download Model from Powershell
+
+```powershell
+$ ollama pull aya-expanse
+$ ollama pull gemma3
+```
+
+3. Setup Ollama server by launching from GUI or Powershell
+
+```powershell
+# if you need detail log information such as GPU usage
+$ $env:OLLAMA_DEBUG=1
+$ ollama serve 
+```
+
+4. (LLPlayer) Setup Ollama endpoint and model in `Subtitles -> Translate` section
+5. (LLPlayer) Clicking `Hello API` button to test API
+6. (LLPlayer) Enable translation from the subtitle button in seek bar
+7. Ollama's response time can be checked from the console when started with `ollama serve`.
 
 
 ### LMStudio
@@ -68,7 +92,8 @@ The server must be up and running and the model must be downloaded in the comman
 LM Studio: https://lmstudio.ai
 
 It is an LLM engine that runs locally.  
-Since the AI is run locally, a considerable CPU and GPU are required to use it comfortably.
+Since the AI is run locally, a considerable CPU and GPU are required to use it comfortably.  
+The amount of memory is important for a GPU.
 
 The server must be up and running and the model must be downloaded in the GUI.
 
