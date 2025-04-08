@@ -103,7 +103,6 @@ The server must be up and running and the model must be downloaded in the GUI.
 * [gemma-3-4b](https://lmstudio.ai/model/gemma-3-4b)
 * [gemma-3-12b](https://lmstudio.ai/model/gemma-3-12b)
 
-
 #### Setup Overview
 
 1. Install LM Studio
@@ -115,9 +114,10 @@ $ lms get aya-23-8b
 
 3. Setup LM Studio API from GUI
 
-You don't need to select model from GUI!
+You don't need to select model from GUI.  
+You may need to change default port 1234 to some number.
 
-![LMStudio](https://github.com/user-attachments/assets/411cba8e-3436-49ea-9718-9539acfa9b48)
+![Uploading LMStudio.png…]()
 
 4. Do same steps as Ollama
 
