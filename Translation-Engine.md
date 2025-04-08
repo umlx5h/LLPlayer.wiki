@@ -117,7 +117,7 @@ $ lms get aya-23-8b
 You don't need to select model from GUI.  
 You may need to change default port 1234 to some number.
 
-![Uploading LMStudio.png…]()
+![LM Studio](https://github.com/user-attachments/assets/487651c1-1c47-4592-b5e8-42705eb2958d)
 
 4. Do same steps as Ollama
 
