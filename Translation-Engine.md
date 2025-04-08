@@ -97,6 +97,30 @@ The amount of memory is important for a GPU.
 
 The server must be up and running and the model must be downloaded in the GUI.
 
+#### Recommended Models
+
+* [aya-23-8b](https://lmstudio.ai/model/aya-23-8b)
+* [gemma-3-4b](https://lmstudio.ai/model/gemma-3-4b)
+* [gemma-3-12b](https://lmstudio.ai/model/gemma-3-12b)
+
+
+#### Setup Overview
+
+1. Install LM Studio
+2. Download Model from GUI or Powershell
+
+```powershell
+$ lms get aya-23-8b
+```
+
+3. Setup LM Studio API from GUI
+
+You don't need to select model from GUI!
+
+![LMStudio](https://github.com/user-attachments/assets/411cba8e-3436-49ea-9718-9539acfa9b48)
+
+4. Do same steps as Ollama
+
 ### OpenAI
 
 | Accuracy | Speed | Price | Local / Remote |
