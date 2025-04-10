@@ -82,6 +82,15 @@ $ ollama serve
 6. (LLPlayer) Enable translation from the subtitle button in seek bar
 7. Ollama's response time can be checked from the console when started with `ollama serve`.
 
+#### Tips
+
+Ollama is officially provided only as an API and CLI.  
+If you want a GUI like LM Studio for testing, you will need to install a separate tool.
+
+Recommended GUIs
+
+* [ChatBox](https://chatboxai.app)
+* [Msty](https://msty.app)
 
 ### LMStudio
 
