@@ -155,3 +155,70 @@ API key is required with registered account.
 Billing is required to use the service.
 
 It can translate with very high accuracy.
+
+
+## LLM Translation Tips
+
+
+### What is the context-aware translation?
+Each piece of subtitle data is independent. If these are translated by API one by one, the translation will inevitably be inaccurate because the context of the entire subtitle is not taken into account.  
+
+If a sentence is cut off in the middle, the translation will be particularly inaccurate.
+
+However, LLM can increase accuracy by sending multiple previous subtitles to the chat simultaneously, rather than sending them one by one.
+
+The actual API call now works as follows.
+```
+$ curl http://localhost:11434/api/chat -d '{
+  "model": "aya-expanse:latest",
+  "messages": [
+    {
+      "role": "system",
+      "content": "I will send the text of the subtitles for the video one at a time. Please translate the text while taking into account the context of the previous text.\nTranslate from English to Japanese."
+    },
+    {
+      "role": "user",
+      "content": "Chris Anderson: This is such a strange thing."
+    },
+    {
+      "role": "assistant",
+      "content": "クリス・アンダーソン：これって、本当に変なことだよね。"
+    },
+    {
+      "role": "user",
+      "content": "Your software, Linux, is in millions of computers,"
+    },
+    {
+      "role": "assistant",
+      "content": "あなたのソフトウェア、Linuxは何百万人ものコンピュータにインストールされていますが、"
+    },
+    {
+      "role": "user",
+      "content": "it probably powers much of the Internet."
+    }
+  ],
+  "stream": false
+}'
+
+{
+  "model": "aya-expanse:latest",
+  "created_at": "2025-04-01T01:03:22.4755695Z",
+  "message": {
+    "role": "assistant",
+    "content": "それはおそらくインターネットの大半を動かしているでしょう。"
+  },
+  "done_reason": "stop",
+  "done": true,
+  "total_duration": 1201720300,
+  "load_duration": 26240300,
+  "prompt_eval_count": 148,
+  "prompt_eval_duration": 350339700,
+  "eval_count": 15,
+  "eval_duration": 822862100
+}
+```
+
+From `Subtitles > Translate` section in settings, if `Translate Chat Method` is set to `KeepContext`, the translation will be done while preserving context.
+
+But be careful with paid LLMs, as more tokens will be consumed.  
+The number of subtitles sent simultaneously can be adjusted in the settings.
