@@ -165,7 +165,7 @@ Each piece of subtitle data is independent. If these are translated by API one b
 
 If a sentence is cut off in the middle, the translation will be particularly inaccurate.
 
-However, LLM can increase accuracy by sending multiple previous subtitles to the chat simultaneously, rather than sending them one by one.
+It's very difficult to solve this problem with the normal translation API, but LLM can increase accuracy by sending multiple previous subtitles to the chat simultaneously, rather than sending them one by one.
 
 The actual API call now works as follows.
 
