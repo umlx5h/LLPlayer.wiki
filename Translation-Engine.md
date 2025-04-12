@@ -168,7 +168,8 @@ If a sentence is cut off in the middle, the translation will be particularly ina
 However, LLM can increase accuracy by sending multiple previous subtitles to the chat simultaneously, rather than sending them one by one.
 
 The actual API call now works as follows.
-```
+
+```bash
 $ curl http://localhost:11434/api/chat -d '{
   "model": "aya-expanse:latest",
   "messages": [
