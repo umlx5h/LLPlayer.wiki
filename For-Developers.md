@@ -1,6 +1,9 @@
 It is written in C# and WPF, so customization is relatively easy compared to C projects.  
 This page provides a collection of useful tips for development.
 
+DeepWiki can also be helpful.  
+https://deepwiki.com/umlx5h/LLPlayer
+
 ## Development Environment
 
 [Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/) is usually recommended.
@@ -49,6 +52,6 @@ You will understand it after doing the tutorial above.
 
 https://github.com/FFmpeg/FFmpeg/blob/master/fftools/ffplay.c
 
-More details on the ffmpeg API can be found in the following document.
+More details on the ffmpeg API can be found in the following reference.
 
 https://ffmpeg.org/doxygen/7.0/index.html
