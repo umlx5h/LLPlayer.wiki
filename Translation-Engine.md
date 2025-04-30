@@ -4,7 +4,7 @@ LLPlayer supports multiple translation engines. Each engine is explained below.
 
 It is a normal translation API, sending subtitles one by one, so accuracy is low, but it works fast and very stable.
 
-### GoogleV1
+### Google V1
 
 | Accuracy (A-E) | Speed (A-E) | Price | Local / Remote |
 | -------------- | ----------- | ----- | -------------- |
