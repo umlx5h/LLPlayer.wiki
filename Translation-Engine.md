@@ -51,6 +51,8 @@ It is an LLM engine that runs locally.
 Since the AI is run locally, a significant CPU and GPU are required to use it comfortably.  
 The amount of memory is important for a GPU.
 
+Not recommended for AMD GPUs as Vulkan is not available.
+
 The server must be up and running and the model must be downloaded in the command line.
 
 #### Recommended Models
@@ -103,6 +105,8 @@ LM Studio: https://lmstudio.ai
 It is an LLM engine that runs locally.  
 Since the AI is run locally, a considerable CPU and GPU are required to use it comfortably.  
 The amount of memory is important for a GPU.
+
+Both CUDA and Vulkan are available.
 
 The server must be up and running and the model must be downloaded in the GUI.
 
