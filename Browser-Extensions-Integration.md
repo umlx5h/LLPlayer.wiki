@@ -35,7 +35,7 @@ In `Auto Text Copy Target`, You can select the subtitles to be copied. The defau
 ### 4. (LLPlayer) Set up a shortcut to toggle auto-copy
 
 It is recommended that you toggle the auto-copy feature as needed, as subtitles are copied to the clipboard each time they change.  
-The default key is set to `Alt+A`.
+The default key is set to `Ctrl+A`.
 
 If you want to change this, or if it is not set, let's set it.
 
@@ -66,4 +66,4 @@ Thus, you can use a browser extension such as `Yomitan` or `10ten` to look up th
 
 Note that this will not work for bitmap subtitles. You must prepare text subtitles or convert bitmap to text with OCR.
 
-If you no longer need it, press `Alt+A` or other to turn off the auto-copy function.
+If you no longer need it, press `Ctrl+A` or other to turn off the auto-copy function.
