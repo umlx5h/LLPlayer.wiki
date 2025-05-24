@@ -4,7 +4,7 @@ LLPlayer supports multiple translation engines. Each engine is explained below.
 
 It is a normal translation API, sending subtitles one by one, so accuracy is low, but it works fast and very stable.
 
-### GoogleV1
+### Google V1
 
 | Accuracy (A-E) | Speed (A-E) | Price | Local / Remote |
 | -------------- | ----------- | ----- | -------------- |
@@ -28,7 +28,7 @@ API key is required with registered account. A certain amount of usage per month
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
-| C        | C     | Free  | Remote         |
+| C        | B     | Free  | Remote         |
 
 DeepLX: https://github.com/OwO-Network/DeepLX
 
@@ -94,7 +94,7 @@ Recommended GUIs
 * [ChatBox](https://chatboxai.app)
 * [Msty](https://msty.app)
 
-### LMStudio
+### LM Studio
 
 | Accuracy | Speed | Price | Local / Remote |
 | -------- | ----- | ----- | -------------- |
@@ -134,6 +134,20 @@ You may need to change default port 1234 to some number.
 
 4. Do same steps as Ollama
 
+### KoboldCpp
+
+| Accuracy | Speed | Price | Local / Remote |
+| -------- | ----- | ----- | -------------- |
+| A - D    | B - E | Free  | Local          |
+
+KoboldCpp: https://github.com/LostRuins/koboldcpp
+
+It is an LLM engine that runs locally.  
+
+Both CUDA and Vulkan are available.
+
+The server must be up and running and the GGUF model must be loaded in the GUI.
+
 ### OpenAI
 
 | Accuracy | Speed | Price | Local / Remote |
@@ -146,6 +160,10 @@ API key is required with registered account.
 Billing is required to use the service.  
 
 It can translate with very high accuracy.
+
+### OpenAI Like
+
+This can be used when using any OpenAI compatible API.
 
 ### Claude
 
@@ -160,6 +178,15 @@ Billing is required to use the service.
 
 It can translate with very high accuracy.
 
+### LiteLLM
+
+LiteLLM: https://docs.litellm.ai/docs/
+
+LiteLLM provides an OpenAI-compatible proxy to any LLM API.  
+OpenAI non-compatible APIs such as Gemini and Grok can be used via proxy.
+
+Supported LLM API: https://docs.litellm.ai/docs/providers  
+How to setup LiteLLM Proxy: https://docs.litellm.ai/docs/simple_proxy
 
 ## LLM Translation Tips
 
