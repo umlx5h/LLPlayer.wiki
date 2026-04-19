@@ -6,9 +6,9 @@ It is a normal translation API, sending subtitles one by one, so accuracy is low
 
 ### Google V1
 
-| Accuracy (A-E) | Speed (A-E) | Price | Local / Remote |
-| -------------- | ----------- | ----- | -------------- |
-| D              | A           | Free  | Remote         |
+| Accuracy (A-E) | Speed (A-E) | Price | Require Account | Local / Remote |
+| -------------- | ----------- | ----- | --------------- | -------------- |
+| D              | A           | Free  | No              | Remote         |
 
 Google Translation V1: https://translate.googleapis.com
 
