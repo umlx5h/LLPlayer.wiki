@@ -32,7 +32,7 @@ Azure Translator API: https://learn.microsoft.com/en-us/azure/ai-services/transl
 
 Currently, [Text translation v3 (GA) API](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/overview?tabs=ga) is used.
 
-A certain amount of usage is available for free.
+A certain amount of usage is available for free.  
 You need a Microsoft account and must sign up for Azure, and obtain an API key (`Ocp-Apim-Subscription-Key`).
 
 ### DeepL
