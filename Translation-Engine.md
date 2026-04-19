@@ -14,11 +14,32 @@ Google Translation V1: https://translate.googleapis.com
 
 Translation accuracy is not good, but it is free and very fast.
 
+### Bing
+
+| Accuracy (A-E) | Speed (A-E) | Price | Require Account | Local / Remote |
+| -------------- | ----------- | ----- | --------------- | -------------- |
+| C              | A           | Free  | No              | Remote         |
+
+Bing Translation API: https://www.bing.com/translator
+
+### Azure
+
+| Accuracy (A-E) | Speed (A-E) | Price        | Require Account | Local / Remote |
+| -------------- | ----------- | ------------ | --------------- | -------------- |
+| C              | A           | Free or Paid | Yes             | Remote         |
+
+Azure Translator API: https://learn.microsoft.com/en-us/azure/ai-services/translator/overview
+
+Currently, [Text translation v3 (GA) API](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/overview?tabs=ga) is used.
+
+A certain amount of usage is available for free.
+You need a Microsoft account and must sign up for Azure, and obtain an API key (`Ocp-Apim-Subscription-Key`).
+
 ### DeepL
 
-| Accuracy | Speed | Price        | Local / Remote |
-| -------- | ----- | ------------ | -------------- |
-| C        | B     | Free or Paid | Remote         |
+| Accuracy | Speed | Price        | Require Account | Local / Remote |
+| -------- | ----- | ------------ | --------------- | -------------- |
+| C        | A     | Free or Paid | Yes             | Remote         |
 
 DeepL: https://www.deepl.com
 
@@ -26,9 +47,9 @@ API key is required with registered account. A certain amount of usage per month
 
 ### DeepLX
 
-| Accuracy | Speed | Price | Local / Remote |
-| -------- | ----- | ----- | -------------- |
-| C        | B     | Free  | Remote         |
+| Accuracy | Speed | Price | Require Account | Local / Remote |
+| -------- | ----- | ----- | --------------- | -------------- |
+| C        | B     | Free  | No              | Remote         |
 
 DeepLX: https://github.com/OwO-Network/DeepLX
 
@@ -64,7 +85,7 @@ The server must be up and running and the model must be downloaded in the comman
 #### Setup Overview
 
 1. Install Ollama
-2. Download Model from Powershell
+2. Download Model from Powershell (or GUI)
 
 ```powershell
 $ ollama pull aya-expanse
@@ -83,16 +104,6 @@ $ ollama serve
 5. (LLPlayer) Clicking `Hello API` button to test API
 6. (LLPlayer) Enable translation from the subtitle button in seek bar
 7. Ollama's response time can be checked from the console when started with `ollama serve`.
-
-#### Tips
-
-Ollama is officially provided only as an API and CLI.  
-If you want a GUI like LM Studio for testing, you will need to install a separate tool.
-
-Recommended GUIs
-
-* [ChatBox](https://chatboxai.app)
-* [Msty](https://msty.app)
 
 ### LM Studio
 
