@@ -6,9 +6,9 @@ https://deepwiki.com/umlx5h/LLPlayer
 
 ## Development Environment
 
-[Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/) is usually recommended.
+[Visual Studio Community 2026](https://visualstudio.microsoft.com/vs/community/) is usually recommended.
 
-If you install VS with desktop development in C# enabled, you can open the sln file and build right away.
+If you install VS with desktop development in C# enabled, you can open the slnx file and build right away.
 
 ## Core of the video player
 
