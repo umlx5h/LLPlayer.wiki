@@ -80,7 +80,8 @@ The server must be up and running and the model must be downloaded in the comman
 
 * [aya-expanse](https://ollama.com/library/aya-expanse)
 * [aya](https://ollama.com/library/aya)
-* [gemma3](https://ollama.com/library/gemma3)
+* [gemma4](https://ollama.com/library/gemma4)
+* [translategemma](https://ollama.com/library/translategemma)
 
 #### Setup Overview
 
@@ -89,7 +90,7 @@ The server must be up and running and the model must be downloaded in the comman
 
 ```powershell
 $ ollama pull aya-expanse
-$ ollama pull gemma3
+$ ollama pull gemma4
 ```
 
 3. Setup Ollama server by launching from GUI or Powershell
@@ -123,9 +124,7 @@ The server must be up and running and the model must be downloaded in the GUI.
 
 #### Recommended Models
 
-* [aya-23-8b](https://lmstudio.ai/model/aya-23-8b)
-* [gemma-3-4b](https://lmstudio.ai/model/gemma-3-4b)
-* [gemma-3-12b](https://lmstudio.ai/model/gemma-3-12b)
+* [Gemma 4](https://lmstudio.ai/models/gemma-4)
 
 #### Setup Overview
 
@@ -133,7 +132,7 @@ The server must be up and running and the model must be downloaded in the GUI.
 2. Download Model from GUI or Powershell
 
 ```powershell
-$ lms get aya-23-8b
+$ lms get google/gemma-4-e4b
 ```
 
 3. Setup LM Studio API from GUI
